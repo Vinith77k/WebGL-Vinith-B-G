@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASHENFALL – The Last Hunt</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="hud">
+    <div id="top-bar">
+      <div class="stat-group">
+        <div class="label">ASHEN WARDEN</div>
+        <div class="bar hp-bar"><div id="player-hp"></div></div>
+        <div class="bar stamina-bar"><div id="player-stamina"></div></div>
+      </div>
+      <div id="quest-box">
+        <div class="quest-title">ACTIVE QUEST</div>
+        <div id="quest-text">Approach the Castle Ruins</div>
+      </div>
+      <div class="stat-group right" id="boss-hud">
+        <div class="label" id="boss-name">CINDERWYRM</div>
+        <div class="bar boss-bar"><div id="boss-hp"></div></div>
+      </div>
+    </div>
+
+    <div id="message-banner"></div>
+
+    <div id="controls-hint">
+      <span>WASD</span> Move &nbsp;|&nbsp;
+      <span>Shift</span> Sprint &nbsp;|&nbsp;
+      <span>Space</span> Roll / Dodge &nbsp;|&nbsp;
+      <span>LMB / J</span> Slash &nbsp;|&nbsp;
+      <span>RMB / K</span> Heavy Cleave &nbsp;|&nbsp;
+      <span>Mouse</span> Orbit Camera
+    </div>
+  </div>
+
+  <div id="overlay">
+    <h1>ASHENFALL</h1>
+    <p class="subtitle">THE LAST HUNT</p>
+    <button id="start-btn">ENTER THE ASHES</button>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
